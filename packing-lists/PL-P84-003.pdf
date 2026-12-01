@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 953 >>
+stream
+BT
+/F1 14 Tf
+40 795 Td
+(PETROBRAS P84 - PACKING LIST 003) Tj
+/F1 9 Tf
+0 -18 Td
+(Document: PL-P84-003   |   Destination: Singapore Yard   |   Status: EXPORTED) Tj
+0 -24 Td
+/F1 8 Tf
+(ITEM  |  TAG NUMBER                          |  MASTER TAG                   |  DESCRIPTION         |  WEIGHT) Tj
+ET
+0.7 w
+40 730 m 555 730 l S
+BT
+/F1 8 Tf
+1 0 0 1 40 712 Tm (01) Tj
+1 0 0 1 70 712 Tm (M08_4"-PR-D05-0088-CS_SPOOL04) Tj
+1 0 0 1 255 712 Tm (P84-M08-PR-D05-0088-001-001) Tj
+1 0 0 1 415 712 Tm (PRODUCTION RISER) Tj
+1 0 0 1 515 712 Tm (31.20 kg) Tj
+1 0 0 1 40 690 Tm (02) Tj
+1 0 0 1 70 690 Tm (M06_1"-BG-B10-0213-NI_SPOOL05) Tj
+1 0 0 1 255 690 Tm (P84-M06-BG-B10-0213-003-001) Tj
+1 0 0 1 415 690 Tm (INERT GAS BRANCH) Tj
+1 0 0 1 515 690 Tm (9.85 kg) Tj
+1 0 0 1 40 668 Tm (03) Tj
+1 0 0 1 70 668 Tm (M08_6"-PR-D05-0088-SS_SPOOL08) Tj
+1 0 0 1 255 668 Tm (P84-M08-PR-D05-0088-002-001) Tj
+1 0 0 1 415 668 Tm (MANIFOLD OUTLET) Tj
+1 0 0 1 515 668 Tm (42.10 kg) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001244 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1314
+%%EOF
